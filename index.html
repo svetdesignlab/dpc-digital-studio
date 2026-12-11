@@ -6,20 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>ДПК Цифровая студия — Дизайн, разработка и цифровые продукты</title>
-  <meta name="description" content="ДПК Цифровая студия. Создание сайтов, веб-дизайн, разработка цифровых продуктов, вайбкодинг и автоматизация бизнеса.">
-
+  <meta name="description" content="ДПК Цифровая студия. Создание сайтов под ключ, веб-дизайн, разработка цифровых продуктов, вайбкодинг и автоматизация бизнеса.">
   <meta name="theme-color" content="#050505">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://designpluscode.ru/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ДПК Цифровая студия">
+  <meta property="og:description" content="Веб-дизайн, разработка сайтов и цифровых продуктов.">
+  <meta property="og:url" content="https://designpluscode.ru/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@300;400;500;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
 
   <style>
-    /* =====================================
-       01. ОСНОВНЫЕ НАСТРОЙКИ
-    ===================================== */
-
     :root {
       --bg: #050505;
       --bg-soft: #0b0b0b;
@@ -30,10 +31,8 @@
       --gray: #85817b;
       --gray-dark: #45413c;
       --line: rgba(172, 124, 60, 0.25);
-
       --font-main: "Afacad Flux", sans-serif;
       --font-logo: "Russo One", sans-serif;
-
       --container: 1320px;
       --transition: 0.4s ease;
     }
@@ -130,9 +129,7 @@
       line-height: 1.55;
     }
 
-    /* =====================================
-       02. PRELOADER
-    ===================================== */
+    /* PRELOADER */
 
     .preloader {
       position: fixed;
@@ -148,6 +145,7 @@
     .preloader.hidden {
       opacity: 0;
       visibility: hidden;
+      pointer-events: none;
     }
 
     .preloader-content {
@@ -186,9 +184,7 @@
       to { transform: translateX(0); }
     }
 
-    /* =====================================
-       03. HEADER
-    ===================================== */
+    /* HEADER */
 
     .header {
       position: fixed;
@@ -306,9 +302,7 @@
       transform: translateY(-3.5px) rotate(-45deg);
     }
 
-    /* =====================================
-       04. HERO
-    ===================================== */
+    /* HERO */
 
     .hero {
       min-height: 850px;
@@ -329,11 +323,7 @@
       width: 800px;
       height: 800px;
       border-radius: 50%;
-      background: radial-gradient(
-        circle,
-        rgba(172, 124, 60, 0.09),
-        transparent 65%
-      );
+      background: radial-gradient(circle, rgba(172,124,60,0.09), transparent 65%);
       pointer-events: none;
     }
 
@@ -438,8 +428,6 @@
       color: var(--gold);
     }
 
-    /* Металлический объект */
-
     .hero-visual {
       display: flex;
       align-items: center;
@@ -462,21 +450,8 @@
       position: absolute;
       inset: 80px;
       border-radius: 50%;
-      background:
-        radial-gradient(
-          circle at 32% 25%,
-          #f0dfc2 0%,
-          #9a8b76 8%,
-          #4c4439 22%,
-          #171512 43%,
-          #080808 60%,
-          #80643e 78%,
-          #17130e 100%
-        );
-      box-shadow:
-        inset -25px -30px 60px #000,
-        inset 15px 15px 35px rgba(255,255,255,0.12),
-        0 0 90px rgba(172,124,60,0.12);
+      background: radial-gradient(circle at 32% 25%, #f0dfc2 0%, #9a8b76 8%, #4c4439 22%, #171512 43%, #080808 60%, #80643e 78%, #17130e 100%);
+      box-shadow: inset -25px -30px 60px #000, inset 15px 15px 35px rgba(255,255,255,0.12), 0 0 90px rgba(172,124,60,0.12);
       animation: orbRotate 12s linear infinite;
     }
 
@@ -522,8 +497,8 @@
     }
 
     @keyframes floatObject {
-      0%, 100% { transform: translateY(0) rotate(-5deg); }
-      50% { transform: translateY(-20px) rotate(5deg); }
+      0%, 100% { translate: 0 0; rotate: -5deg; }
+      50% { translate: 0 -20px; rotate: 5deg; }
     }
 
     @keyframes orbRotate {
@@ -557,9 +532,7 @@
       background: var(--gold);
     }
 
-    /* =====================================
-       05. БЕГУЩАЯ СТРОКА
-    ===================================== */
+    /* MARQUEE */
 
     .marquee {
       overflow: hidden;
@@ -594,9 +567,7 @@
       to { transform: translateX(-50%); }
     }
 
-    /* =====================================
-       06. УСЛУГИ
-    ===================================== */
+    /* SERVICES */
 
     .services-header {
       display: flex;
@@ -700,9 +671,7 @@
       font-size: 13px;
     }
 
-    /* =====================================
-       07. ВАЙБКОДИНГ
-    ===================================== */
+    /* VIBE CODING */
 
     .vibe-section {
       background: #0a0908;
@@ -763,9 +732,7 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      background:
-        radial-gradient(circle at 50% 50%, rgba(172,124,60,0.1), transparent 60%),
-        #080807;
+      background: radial-gradient(circle at 50% 50%, rgba(172,124,60,0.1), transparent 60%), #080807;
     }
 
     .vibe-visual::before,
@@ -807,9 +774,7 @@
       50% { transform: rotate(8deg) translateY(-15px); }
     }
 
-    /* =====================================
-       08. ПОРТФОЛИО
-    ===================================== */
+    /* PORTFOLIO */
 
     .portfolio-header {
       display: flex;
@@ -889,27 +854,19 @@
     }
 
     .art-one {
-      background:
-        radial-gradient(circle at 70% 40%, #403020, transparent 30%),
-        linear-gradient(135deg, #17120d, #050505);
+      background: radial-gradient(circle at 70% 40%, #403020, transparent 30%), linear-gradient(135deg, #17120d, #050505);
     }
 
     .art-two {
-      background:
-        radial-gradient(circle at 40% 50%, #30302d, transparent 40%),
-        #080808;
+      background: radial-gradient(circle at 40% 50%, #30302d, transparent 40%), #080808;
     }
 
     .art-three {
-      background:
-        radial-gradient(circle at 50% 50%, #44301c, transparent 35%),
-        #0c0a08;
+      background: radial-gradient(circle at 50% 50%, #44301c, transparent 35%), #0c0a08;
     }
 
     .art-four {
-      background:
-        radial-gradient(circle at 60% 40%, #29251f, transparent 40%),
-        #080808;
+      background: radial-gradient(circle at 60% 40%, #29251f, transparent 40%), #080808;
     }
 
     .project-mockup {
@@ -995,9 +952,7 @@
       padding-left: 20px;
     }
 
-    /* =====================================
-       09. ПРАЙС
-    ===================================== */
+    /* PRICE */
 
     .price-section {
       background: #090807;
@@ -1093,9 +1048,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* =====================================
-       10. ОБО МНЕ
-    ===================================== */
+    /* ABOUT */
 
     .about-layout {
       display: grid;
@@ -1107,9 +1060,7 @@
     .about-photo {
       min-height: 570px;
       position: relative;
-      background:
-        radial-gradient(circle at 50% 30%, #373027, transparent 45%),
-        linear-gradient(145deg, #17130f, #080808);
+      background: radial-gradient(circle at 50% 30%, #373027, transparent 45%), linear-gradient(145deg, #17130f, #080808);
       border: 1px solid var(--line);
       display: flex;
       align-items: center;
@@ -1120,37 +1071,14 @@
     .about-photo img {
       position: absolute;
       inset: 0;
-      display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center 25%;
     }
 
-    .about-photo::before {
-      display: none;
-    }
-
-    /* Старый текстовый плейсхолдер больше не используется */
-    .about-photo .photo-placeholder {
-      display: none;
-    }
-
-    .about-photo::before {
-      content: none;
-    }
-
     .photo-placeholder {
-      position: absolute;
-      bottom: 20px;
-      left: 20px;
-      right: 20px;
-      padding: 15px;
-      background: rgba(5,5,5,0.8);
-      color: var(--gray);
-      font-size: 12px;
-      letter-spacing: 1px;
-      text-align: center;
+      display: none;
     }
 
     .about-text {
@@ -1185,9 +1113,7 @@
       font-size: 13px;
     }
 
-    /* =====================================
-       11. ПРОЦЕСС РАБОТЫ
-    ===================================== */
+    /* WORKFLOW */
 
     .workflow-grid {
       display: grid;
@@ -1225,9 +1151,7 @@
       font-size: 15px;
     }
 
-    /* =====================================
-       12. ПРЕИМУЩЕСТВА
-    ===================================== */
+    /* ADVANTAGES */
 
     .advantages {
       border-top: 1px solid var(--line);
@@ -1263,9 +1187,7 @@
       font-size: 15px;
     }
 
-    /* =====================================
-       13. КОНТАКТЫ
-    ===================================== */
+    /* CONTACTS */
 
     .contacts-section {
       padding: 150px 0;
@@ -1330,9 +1252,7 @@
       color: var(--gold);
     }
 
-    /* =====================================
-       14. FOOTER
-    ===================================== */
+    /* FOOTER */
 
     .footer {
       padding: 35px 0;
@@ -1366,9 +1286,106 @@
       font-size: 14px;
     }
 
-    /* =====================================
-       15. КНОПКА НАВЕРХ
-    ===================================== */
+    .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 18px;
+      max-width: 480px;
+    }
+
+    .footer-legal a {
+      color: var(--gray);
+      font-size: 13px;
+      transition: color var(--transition);
+    }
+
+    .footer-legal a:hover {
+      color: var(--gold-light);
+    }
+
+    /* COOKIE BANNER */
+
+    .cookie-banner {
+      position: fixed;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      z-index: 3000;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+      display: none;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 25px;
+      background: #11100e;
+      border: 1px solid var(--line);
+      box-shadow: 0 15px 60px rgba(0,0,0,0.65);
+    }
+
+    .cookie-banner.visible {
+      display: grid;
+      animation: cookieAppear 0.35s ease;
+    }
+
+    @keyframes cookieAppear {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .cookie-title {
+      color: var(--gold-light);
+      font-size: 19px;
+      margin-bottom: 7px;
+    }
+
+    .cookie-text {
+      color: var(--gray);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .cookie-text a {
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .cookie-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      min-width: 145px;
+    }
+
+    .cookie-button {
+      padding: 10px 15px;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 14px;
+    }
+
+    .cookie-accept {
+      background: var(--gold);
+      color: #050505;
+    }
+
+    .cookie-accept:hover {
+      background: var(--gold-light);
+    }
+
+    .cookie-reject {
+      background: transparent;
+      color: var(--gold-light);
+    }
+
+    .cookie-reject:hover {
+      background: rgba(172,124,60,0.12);
+    }
+
+    /* BACK TO TOP */
 
     .to-top {
       position: fixed;
@@ -1394,9 +1411,7 @@
       transform: translateY(0);
     }
 
-    /* =====================================
-       16. ПРОГРЕСС ПРОКРУТКИ
-    ===================================== */
+    /* SCROLL PROGRESS */
 
     .scroll-progress {
       position: fixed;
@@ -1408,9 +1423,7 @@
       z-index: 2000;
     }
 
-    /* =====================================
-       17. ПОЯВЛЕНИЕ ЭЛЕМЕНТОВ
-    ===================================== */
+    /* REVEAL */
 
     .reveal {
       opacity: 0;
@@ -1423,9 +1436,7 @@
       transform: translateY(0);
     }
 
-    /* =====================================
-       18. АДАПТИВНОСТЬ
-    ===================================== */
+    /* RESPONSIVE */
 
     @media (max-width: 1050px) {
       .container {
@@ -1452,6 +1463,10 @@
 
       .project-image {
         height: 320px;
+      }
+
+      .footer-inner {
+        flex-wrap: wrap;
       }
     }
 
@@ -1614,6 +1629,34 @@
       .contacts-title {
         letter-spacing: -2px;
       }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-legal {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .cookie-banner {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 18px;
+      }
+
+      .cookie-actions {
+        flex-direction: row;
+      }
+
+      .cookie-button {
+        flex: 1;
+      }
     }
 
     @media (max-width: 430px) {
@@ -1735,15 +1778,15 @@
         text-align: left;
       }
 
-      .footer-inner {
+      .cookie-actions {
         flex-direction: column;
-        text-align: center;
+      }
+
+      .to-top {
+        right: 15px;
+        bottom: 15px;
       }
     }
-
-    /* =====================================
-       19. УМЕНЬШЕНИЕ АНИМАЦИЙ
-    ===================================== */
 
     @media (prefers-reduced-motion: reduce) {
       *,
@@ -1796,7 +1839,10 @@
         Обсудить проект ↗
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
         <span></span>
         <span></span>
       </button>
@@ -1811,7 +1857,6 @@
       <div class="container hero-grid">
 
         <div class="hero-content reveal">
-
           <div class="hero-overline">
             Независимая цифровая студия
           </div>
@@ -1838,16 +1883,13 @@
               Исследовать возможности ↓
             </a>
           </div>
-
         </div>
 
         <div class="hero-visual" id="heroVisual">
-
           <div class="orbital-system" id="orbitalSystem">
             <div class="orbital-ring">
               <div class="orbital-dot"></div>
             </div>
-
             <div class="orbital-ring ring-two"></div>
             <div class="orbital-ring ring-three"></div>
             <div class="metal-orb"></div>
@@ -1856,7 +1898,6 @@
           <div class="hero-visual-caption">
             Design / Code / Technology
           </div>
-
         </div>
 
       </div>
@@ -1876,7 +1917,6 @@
         <div class="marquee-item">Технологии <span>✳</span></div>
         <div class="marquee-item">Маркетинг <span>✳</span></div>
         <div class="marquee-item">Цифровые продукты <span>✳</span></div>
-
         <div class="marquee-item">Дизайн <span>✳</span></div>
         <div class="marquee-item">Разработка <span>✳</span></div>
         <div class="marquee-item">Технологии <span>✳</span></div>
@@ -1913,14 +1953,12 @@
               <span class="service-category">Design</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
                   Проектирование пользовательских интерфейсов,
                   визуальных концепций и дизайн-систем.
                   Разработка прототипов и макетов в Figma.
-
                   <div class="service-tags">
                     <span>Figma</span>
                     <span>UX/UI</span>
@@ -1939,14 +1977,12 @@
               <span class="service-category">Web</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
                   Разработка сайтов для бизнеса, экспертов
                   и брендов. Лендинги, многостраничные сайты,
                   корпоративные страницы и интернет-каталоги.
-
                   <div class="service-tags">
                     <span>HTML</span>
                     <span>CSS</span>
@@ -1966,14 +2002,12 @@
               <span class="service-category">Development</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
                   Создание интерактивных веб-приложений,
                   MVP, калькуляторов, конструкторов,
                   личных кабинетов и цифровых инструментов.
-
                   <div class="service-tags">
                     <span>Web Apps</span>
                     <span>MVP</span>
@@ -1993,14 +2027,12 @@
               <span class="service-category">AI Systems</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
                   Разработка AI-ассистентов, чат-ботов,
                   автоматизация повторяющихся процессов
                   и интеграция цифровых инструментов.
-
                   <div class="service-tags">
                     <span>AI</span>
                     <span>Telegram</span>
@@ -2020,14 +2052,12 @@
               <span class="service-category">No-code</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
                   Создание сайтов на Tilda, настройка Zero Block,
                   индивидуальные HTML/CSS/JS-элементы,
                   подключение форм и внешних сервисов.
-
                   <div class="service-tags">
                     <span>Tilda</span>
                     <span>Zero Block</span>
@@ -2046,7 +2076,6 @@
               <span class="service-category">Marketing</span>
               <span class="service-plus">+</span>
             </button>
-
             <div class="service-content">
               <div class="service-content-inner">
                 <div class="service-description">
@@ -2054,7 +2083,6 @@
                   упаковка бизнеса, контент и продвижение.
                   Связываю сайт и маркетинговые инструменты
                   в единую систему привлечения клиентов.
-
                   <div class="service-tags">
                     <span>Стратегия</span>
                     <span>SMM</span>
@@ -2076,7 +2104,6 @@
       <div class="container vibe-layout">
 
         <div class="vibe-content reveal">
-
           <div class="section-label">02 / Новая технология</div>
 
           <h2 class="vibe-title">
@@ -2091,42 +2118,18 @@
           </p>
 
           <div class="vibe-features">
-            <div class="vibe-feature">
-              <span>01</span>
-              Веб-приложения и MVP
-            </div>
-
-            <div class="vibe-feature">
-              <span>02</span>
-              Конструкторы и калькуляторы
-            </div>
-
-            <div class="vibe-feature">
-              <span>03</span>
-              Личные кабинеты и мини-CRM
-            </div>
-
-            <div class="vibe-feature">
-              <span>04</span>
-              AI-ассистенты и боты
-            </div>
-
-            <div class="vibe-feature">
-              <span>05</span>
-              API и интеграции
-            </div>
-
-            <div class="vibe-feature">
-              <span>06</span>
-              Автоматизация процессов
-            </div>
+            <div class="vibe-feature"><span>01</span>Веб-приложения и MVP</div>
+            <div class="vibe-feature"><span>02</span>Конструкторы и калькуляторы</div>
+            <div class="vibe-feature"><span>03</span>Личные кабинеты и мини-CRM</div>
+            <div class="vibe-feature"><span>04</span>AI-ассистенты и боты</div>
+            <div class="vibe-feature"><span>05</span>API и интеграции</div>
+            <div class="vibe-feature"><span>06</span>Автоматизация процессов</div>
           </div>
 
           <a href="#contacts" class="button-primary" style="margin-top: 40px;">
             Обсудить разработку
             <span class="arrow">↗</span>
           </a>
-
         </div>
 
         <div class="vibe-visual reveal">
@@ -2165,9 +2168,7 @@
                 <div class="project-art art-one">
                   <div class="project-mockup">
                     <div class="mockup-logo">ДПК / Студия</div>
-                    <div class="mockup-title">
-                      Digital<br>Experience
-                    </div>
+                    <div class="mockup-title">Digital<br>Experience</div>
                     <div>
                       <div class="mockup-line"></div>
                       <div class="mockup-small">DESIGN / DEVELOPMENT</div>
@@ -2175,7 +2176,6 @@
                   </div>
                 </div>
               </div>
-
               <div class="project-info">
                 <div>
                   <h3 class="project-title">Цифровая Студия</h3>
@@ -2192,9 +2192,7 @@
                 <div class="project-art art-two">
                   <div class="project-mockup">
                     <div class="mockup-logo">BRAND / IDENTITY</div>
-                    <div class="mockup-title">
-                      Visual<br>Identity
-                    </div>
+                    <div class="mockup-title">Visual<br>Identity</div>
                     <div>
                       <div class="mockup-line"></div>
                       <div class="mockup-small">BRANDING / DESIGN</div>
@@ -2202,7 +2200,6 @@
                   </div>
                 </div>
               </div>
-
               <div class="project-info">
                 <div>
                   <h3 class="project-title">Brand Identity</h3>
@@ -2219,9 +2216,7 @@
                 <div class="project-art art-three">
                   <div class="project-mockup">
                     <div class="mockup-logo">WEB APPLICATION</div>
-                    <div class="mockup-title">
-                      Digital<br>Product
-                    </div>
+                    <div class="mockup-title">Digital<br>Product</div>
                     <div>
                       <div class="mockup-line"></div>
                       <div class="mockup-small">CODE / MVP / AI</div>
@@ -2229,7 +2224,6 @@
                   </div>
                 </div>
               </div>
-
               <div class="project-info">
                 <div>
                   <h3 class="project-title">Web Application</h3>
@@ -2246,9 +2240,7 @@
                 <div class="project-art art-four">
                   <div class="project-mockup">
                     <div class="mockup-logo">BUSINESS / WEB</div>
-                    <div class="mockup-title">
-                      Business<br>Website
-                    </div>
+                    <div class="mockup-title">Business<br>Website</div>
                     <div>
                       <div class="mockup-line"></div>
                       <div class="mockup-small">STRATEGY / WEB DESIGN</div>
@@ -2256,7 +2248,6 @@
                   </div>
                 </div>
               </div>
-
               <div class="project-info">
                 <div>
                   <h3 class="project-title">Business Website</h3>
@@ -2303,10 +2294,9 @@
         <div class="price-list" id="priceList"></div>
 
         <p class="price-disclaimer">
-          Указанные цены — стартовые ориентиры для небольших проектов
-          и MVP. Сложные интеграции, нестандартная логика,
-          серверная инфраструктура и расширенный функционал
-          рассчитываются отдельно после согласования технического задания.
+          Указанные цены — стартовые ориентиры. Сложные интеграции,
+          нестандартная логика, серверная инфраструктура и расширенный
+          функционал рассчитываются отдельно после согласования задания.
         </p>
 
       </div>
@@ -2316,12 +2306,13 @@
     <section class="section" id="about">
       <div class="container about-layout">
 
-      <div class="about-photo reveal">
-        <img src="images/svetlana.jpg" alt="Светлана — веб-дизайнер и разработчик">
-      </div>
+        <div class="about-photo reveal">
+          <img src="images/svetlana.jpg"
+               alt="Светлана — веб-дизайнер и разработчик"
+               loading="lazy">
+        </div>
 
         <div class="about-content reveal">
-
           <div class="section-label">05 / Обо мне</div>
 
           <h2 class="section-title">
@@ -2336,14 +2327,12 @@
               созданием сайтов, маркетингом и разработкой
               цифровых решений.
             </p>
-
             <p>
               В работе объединяю визуальную эстетику,
               пользовательский опыт и техническую реализацию.
               Для меня важно не просто создать красивый интерфейс,
               а решить конкретную задачу бизнеса.
             </p>
-
             <p>
               Развиваю направление вайбкодинга:
               изучаю современные инструменты разработки
@@ -2357,18 +2346,15 @@
               <strong>01</strong>
               <span>Дизайн и UX/UI</span>
             </div>
-
             <div class="about-stat">
               <strong>02</strong>
               <span>Разработка</span>
             </div>
-
             <div class="about-stat">
               <strong>03</strong>
               <span>Маркетинг</span>
             </div>
           </div>
-
         </div>
 
       </div>
@@ -2395,53 +2381,40 @@
           <div class="workflow-item reveal">
             <span class="workflow-number">01 / DISCOVERY</span>
             <h3 class="workflow-title">Знакомство и задача</h3>
-            <p class="workflow-description">
-              Изучаю проект, цели, аудиторию и требования.
-            </p>
+            <p class="workflow-description">Изучаю проект, цели, аудиторию и требования.</p>
           </div>
 
           <div class="workflow-item reveal">
             <span class="workflow-number">02 / STRATEGY</span>
             <h3 class="workflow-title">Анализ и структура</h3>
-            <p class="workflow-description">
-              Формирую концепцию, структуру и план реализации.
-            </p>
+            <p class="workflow-description">Формирую концепцию, структуру и план реализации.</p>
           </div>
 
           <div class="workflow-item reveal">
             <span class="workflow-number">03 / DESIGN</span>
             <h3 class="workflow-title">Дизайн</h3>
-            <p class="workflow-description">
-              Разрабатываю визуальную систему и интерфейс.
-            </p>
+            <p class="workflow-description">Разрабатываю визуальную систему и интерфейс.</p>
           </div>
 
           <div class="workflow-item reveal">
             <span class="workflow-number">04 / DEVELOPMENT</span>
             <h3 class="workflow-title">Разработка</h3>
-            <p class="workflow-description">
-              Собираю сайт или приложение, реализую функционал.
-            </p>
+            <p class="workflow-description">Собираю сайт или приложение, реализую функционал.</p>
           </div>
 
           <div class="workflow-item reveal">
             <span class="workflow-number">05 / TESTING</span>
             <h3 class="workflow-title">Тестирование</h3>
-            <p class="workflow-description">
-              Проверяю адаптивность, логику и корректность работы.
-            </p>
+            <p class="workflow-description">Проверяю адаптивность, логику и корректность работы.</p>
           </div>
 
           <div class="workflow-item reveal">
             <span class="workflow-number">06 / LAUNCH</span>
             <h3 class="workflow-title">Запуск</h3>
-            <p class="workflow-description">
-              Передаю проект и помогаю с дальнейшим развитием.
-            </p>
+            <p class="workflow-description">Передаю проект и помогаю с дальнейшим развитием.</p>
           </div>
 
         </div>
-
       </div>
     </section>
 
@@ -2462,54 +2435,35 @@
 
           <div class="advantage reveal">
             <h3>Системный подход</h3>
-            <p>
-              Учитываю бизнес-задачи, аудиторию,
-              пользовательский опыт и цели проекта.
-            </p>
+            <p>Учитываю бизнес-задачи, аудиторию, пользовательский опыт и цели проекта.</p>
           </div>
 
           <div class="advantage reveal">
             <h3>Единая концепция</h3>
-            <p>
-              Дизайн, разработка и содержание
-              работают как единая система.
-            </p>
+            <p>Дизайн, разработка и содержание работают как единая система.</p>
           </div>
 
           <div class="advantage reveal">
             <h3>Современные технологии</h3>
-            <p>
-              Использую актуальные инструменты
-              для создания цифровых продуктов.
-            </p>
+            <p>Использую актуальные инструменты для создания цифровых продуктов.</p>
           </div>
 
           <div class="advantage reveal">
             <h3>Индивидуальные решения</h3>
-            <p>
-              Не ограничиваюсь стандартными шаблонами
-              и типовыми сценариями.
-            </p>
+            <p>Не ограничиваюсь стандартными шаблонами и типовыми сценариями.</p>
           </div>
 
           <div class="advantage reveal">
             <h3>Прозрачный процесс</h3>
-            <p>
-              Согласовываю этапы, объём работ,
-              стоимость и сроки до начала проекта.
-            </p>
+            <p>Согласовываю этапы, объём работ, стоимость и сроки до начала проекта.</p>
           </div>
 
           <div class="advantage reveal">
             <h3>Развитие проекта</h3>
-            <p>
-              Предусматриваю возможность расширения
-              и дальнейшего развития продукта.
-            </p>
+            <p>Предусматриваю возможность расширения и дальнейшего развития продукта.</p>
           </div>
 
         </div>
-
       </div>
     </section>
 
@@ -2548,8 +2502,7 @@
 
             <div class="contact-item">
               <span class="contact-label">Email</span>
-              <a class="contact-value"
-                 href="mailto:designpluscode.ru@yandex.ru">
+              <a class="contact-value" href="mailto:designpluscode.ru@yandex.ru">
                 designpluscode.ru@yandex.ru
               </a>
             </div>
@@ -2595,7 +2548,6 @@
             </div>
 
           </div>
-
         </div>
       </div>
     </section>
@@ -2615,32 +2567,64 @@
         © <span id="currentYear"></span> ДПК Цифровая Студия. Все права защищены.
       </div>
 
-      <a href="#home" class="footer-top">
-        Наверх ↑
-      </a>
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a href="/privacypolicy">Политика конфиденциальности</a>
+        <a href="/public-offer">Публичная оферта</a>
+        <a href="/user-agreement">Пользовательское соглашение</a>
+        <a href="/cookie-policy">Политика Cookie</a>
+      </nav>
+
+      <a href="#home" class="footer-top">Наверх ↑</a>
 
     </div>
   </footer>
 
+  <!-- COOKIE BANNER -->
+  <section class="cookie-banner"
+           id="cookieBanner"
+           aria-label="Уведомление об использовании Cookie"
+           aria-live="polite">
+
+    <div>
+      <div class="cookie-title">Настройки конфиденциальности</div>
+      <p class="cookie-text">
+        Сайт использует файлы Cookie для корректной работы.
+        После подключения аналитических инструментов могут использоваться
+        Яндекс Метрика и VK Pixel. Вы можете принять или отклонить
+        использование необязательных файлов Cookie.
+        Подробнее — в <a href="/cookie-policy">Политике Cookie</a>
+        и <a href="/privacypolicy">Политике конфиденциальности</a>.
+      </p>
+    </div>
+
+    <div class="cookie-actions">
+      <button class="cookie-button cookie-accept" id="cookieAccept">
+        Принять
+      </button>
+      <button class="cookie-button cookie-reject" id="cookieReject">
+        Отклонить
+      </button>
+    </div>
+
+  </section>
+
   <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
 
   <script>
-    /* =====================================
-       01. PRELOADER
-    ===================================== */
+    /* PRELOADER */
 
     window.addEventListener("load", () => {
       const preloader = document.getElementById("preloader");
 
-      setTimeout(() => {
-        preloader.classList.add("hidden");
-      }, 700);
+      if (preloader) {
+        setTimeout(() => {
+          preloader.classList.add("hidden");
+        }, 700);
+      }
     });
 
 
-    /* =====================================
-       02. HEADER И ПРОКРУТКА
-    ===================================== */
+    /* HEADER AND SCROLL */
 
     const header = document.getElementById("header");
     const scrollProgress = document.getElementById("scrollProgress");
@@ -2662,6 +2646,7 @@
     }
 
     window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
 
     toTop.addEventListener("click", () => {
       window.scrollTo({
@@ -2671,9 +2656,7 @@
     });
 
 
-    /* =====================================
-       03. МОБИЛЬНОЕ МЕНЮ
-    ===================================== */
+    /* MOBILE MENU */
 
     const menuToggle = document.getElementById("menuToggle");
     const nav = document.getElementById("nav");
@@ -2683,6 +2666,7 @@
       nav.classList.remove("active");
       menuToggle.classList.remove("active");
       menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Открыть меню");
       document.body.classList.remove("menu-open");
     }
 
@@ -2691,11 +2675,22 @@
 
       menuToggle.classList.toggle("active", isOpen);
       menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Закрыть меню" : "Открыть меню"
+      );
+
       document.body.classList.toggle("menu-open", isOpen);
     });
 
     navLinks.forEach(link => {
       link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
     });
 
     window.addEventListener("resize", () => {
@@ -2705,9 +2700,7 @@
     });
 
 
-    /* =====================================
-       04. АККОРДЕОН УСЛУГ
-    ===================================== */
+    /* SERVICES ACCORDION */
 
     const serviceItems = document.querySelectorAll(".service-item");
 
@@ -2731,9 +2724,7 @@
     });
 
 
-    /* =====================================
-       05. ФИЛЬТР ПОРТФОЛИО
-    ===================================== */
+    /* PORTFOLIO FILTER */
 
     const filterButtons = document.querySelectorAll(".filter-button");
     const projects = document.querySelectorAll(".project");
@@ -2747,9 +2738,7 @@
 
         projects.forEach(project => {
           const category = project.dataset.category;
-
-          const shouldShow =
-            filter === "all" || category === filter;
+          const shouldShow = filter === "all" || category === filter;
 
           project.classList.toggle("hidden", !shouldShow);
         });
@@ -2757,43 +2746,46 @@
     });
 
 
-    /* =====================================
-       06. ПРАЙС
-    ===================================== */
+    /* PRICE LIST */
 
     const priceData = {
       web: [
         {
-          name: "Простой лендинг",
-          description: "Одностраничный сайт с базовой структурой",
-          price: "от 8 000 ₽"
-        },
-        {
-          name: "Лендинг с индивидуальным дизайном",
-          description: "Дизайн, адаптивная вёрстка и интерактив",
-          price: "от 15 000 ₽"
-        },
-        {
-          name: "Сайт на Tilda",
-          description: "Сборка сайта на платформе Tilda",
+          name: "Лендинг до 5 блоков",
+          description: "Дизайн и разработка одностраничного сайта, базовая адаптация",
           price: "от 20 000 ₽"
         },
         {
-          name: "Многостраничный сайт",
-          description: "Несколько страниц с единой структурой",
+          name: "Редизайн сайта",
+          description: "Обновление визуальной концепции и структуры существующего сайта",
           price: "от 25 000 ₽"
         },
         {
-          name: "Вёрстка HTML/CSS",
-          description: "Реализация готового дизайн-макета",
-          price: "от 8 000 ₽"
+          name: "Лендинг 6–10 блоков",
+          description: "Индивидуальный дизайн, адаптивная вёрстка и настройка",
+          price: "от 30 000 ₽"
+        },
+        {
+          name: "Сайт для эксперта или бренда",
+          description: "Портфолио, услуги, личный бренд и презентация бизнеса",
+          price: "от 35 000 ₽"
+        },
+        {
+          name: "Многостраничный сайт",
+          description: "Разработка сайта до 5 страниц",
+          price: "от 40 000 ₽"
+        },
+        {
+          name: "Интернет-магазин",
+          description: "Каталог, карточки товаров и базовая структура магазина",
+          price: "от 70 000 ₽"
         }
       ],
 
       code: [
         {
           name: "Простой веб-калькулятор",
-          description: "Формулы, поля ввода и расчёт результата",
+          description: "Поля ввода, расчёт по заданным формулам и вывод результата",
           price: "от 5 000 ₽"
         },
         {
@@ -2803,7 +2795,7 @@
         },
         {
           name: "Конструктор брифов",
-          description: "Анкеты, сбор ответов и формирование ТЗ",
+          description: "Анкеты, сбор ответов и формирование технического задания",
           price: "от 10 000 ₽"
         },
         {
@@ -2853,24 +2845,29 @@
 
       other: [
         {
-          name: "UX/UI-дизайн",
-          description: "Проектирование интерфейса",
-          price: "от 5 000 ₽"
+          name: "Веб-дизайн",
+          description: "Разработка дизайна отдельных страниц и блоков",
+          price: "от 3 000 ₽"
+        },
+        {
+          name: "Вёрстка отдельного блока",
+          description: "HTML/CSS, анимация и адаптация",
+          price: "от 1 500 ₽"
+        },
+        {
+          name: "Вёрстка лендинга",
+          description: "Реализация готового дизайн-макета",
+          price: "от 12 000 ₽"
         },
         {
           name: "Дополнительный функционал",
           description: "Новые блоки, формы и интерактивные элементы",
-          price: "от 3 000 ₽"
+          price: "от 2 000 ₽"
         },
         {
           name: "Поддержка сайта",
           description: "Технические правки и сопровождение",
           price: "от 3 000 ₽ / мес."
-        },
-        {
-          name: "Поддержка веб-приложения",
-          description: "Контроль и базовое сопровождение",
-          price: "от 5 000 ₽ / мес."
         }
       ]
     };
@@ -2901,7 +2898,6 @@
       tab.addEventListener("click", () => {
         priceTabs.forEach(item => item.classList.remove("active"));
         tab.classList.add("active");
-
         renderPrices(tab.dataset.price);
       });
     });
@@ -2909,9 +2905,7 @@
     renderPrices("web");
 
 
-    /* =====================================
-       07. ПОЯВЛЕНИЕ СЕКЦИЙ
-    ===================================== */
+    /* REVEAL ANIMATIONS */
 
     const revealElements = document.querySelectorAll(".reveal");
 
@@ -2941,9 +2935,7 @@
     }
 
 
-    /* =====================================
-       08. ИНТЕРАКТИВНЫЙ 3D-ОБЪЕКТ
-    ===================================== */
+    /* INTERACTIVE 3D OBJECT */
 
     const heroVisual = document.getElementById("heroVisual");
     const orbitalSystem = document.getElementById("orbitalSystem");
@@ -2965,19 +2957,61 @@
         const rotateY = (x - centerX) / 30;
         const rotateX = (centerY - y) / 30;
 
-        orbitalSystem.style.transform =
-          `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        orbitalSystem.style.setProperty("--pointer-x", rotateX + "deg");
+        orbitalSystem.style.setProperty("--pointer-y", rotateY + "deg");
+        orbitalSystem.classList.add("pointer-active");
       });
 
       heroVisual.addEventListener("mouseleave", () => {
-        orbitalSystem.style.transform = "";
+        orbitalSystem.classList.remove("pointer-active");
+        orbitalSystem.style.removeProperty("--pointer-x");
+        orbitalSystem.style.removeProperty("--pointer-y");
       });
     }
 
 
-    /* =====================================
-       09. ТЕКУЩИЙ ГОД
-    ===================================== */
+    /* COOKIE CONSENT */
+
+    const cookieBanner = document.getElementById("cookieBanner");
+    const cookieAccept = document.getElementById("cookieAccept");
+    const cookieReject = document.getElementById("cookieReject");
+
+    const cookieStorageKey = "dpc_cookie_consent";
+
+    function getCookieConsent() {
+      try {
+        return localStorage.getItem(cookieStorageKey);
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function saveCookieConsent(value) {
+      try {
+        localStorage.setItem(cookieStorageKey, value);
+      } catch (error) {
+        console.warn("Не удалось сохранить настройки Cookie.", error);
+      }
+
+      cookieBanner.classList.remove("visible");
+    }
+
+    if (!getCookieConsent()) {
+      window.setTimeout(() => {
+        cookieBanner.classList.add("visible");
+      }, 1200);
+    }
+
+    cookieAccept.addEventListener("click", () => {
+      saveCookieConsent("accepted");
+    });
+
+    cookieReject.addEventListener("click", () => {
+      saveCookieConsent("rejected");
+    });
+
+
+    /* CURRENT YEAR */
 
     document.getElementById("currentYear").textContent =
       new Date().getFullYear();
