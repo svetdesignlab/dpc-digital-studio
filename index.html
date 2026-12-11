@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -1116,12 +1117,27 @@
       overflow: hidden;
     }
 
+    .about-photo img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
     .about-photo::before {
-      content: "ДПК";
-      font-family: var(--font-logo);
-      font-size: 100px;
-      color: rgba(172,124,60,0.16);
-      letter-spacing: 5px;
+      display: none;
+    }
+
+    /* Старый текстовый плейсхолдер больше не используется */
+    .about-photo .photo-placeholder {
+      display: none;
+    }
+
+    .about-photo::before {
+      content: none;
     }
 
     .photo-placeholder {
@@ -2300,11 +2316,9 @@
     <section class="section" id="about">
       <div class="container about-layout">
 
-        <div class="about-photo reveal">
-          <div class="photo-placeholder">
-            МЕСТО ДЛЯ ЛИЧНОЙ ФОТОГРАФИИ
-          </div>
-        </div>
+      <div class="about-photo reveal">
+        <img src="images/svetlana.jpg" alt="Светлана — веб-дизайнер и разработчик">
+      </div>
 
         <div class="about-content reveal">
 
@@ -2972,6 +2986,3 @@
 
 </body>
 </html>
-
-
-
