@@ -852,6 +852,17 @@
       transform: scale(1.04);
     }
 
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .project:hover .project-image img {
+      transform: scale(1.04);
+    }
+
     .art-one {
       background: radial-gradient(circle at 70% 40%, #403020, transparent 30%), linear-gradient(135deg, #17120d, #050505);
     }
@@ -933,10 +944,19 @@
       margin-top: 5px;
     }
 
+    .project-description {
+      color: var(--gray);
+      font-size: 15px;
+      line-height: 1.5;
+      margin-top: 12px;
+      max-width: 520px;
+    }
+
     .project-arrow {
       font-size: 25px;
       color: var(--gold);
       transition: transform var(--transition);
+      flex-shrink: 0;
     }
 
     .project:hover .project-arrow {
@@ -1769,6 +1789,14 @@
         padding: 15px;
       }
 
+      .project-title {
+        font-size: 24px;
+      }
+
+      .project-description {
+        font-size: 14px;
+      }
+
       .workflow-grid {
         grid-template-columns: 1fr;
       }
@@ -2190,6 +2218,7 @@
 
         <div class="portfolio-grid">
 
+          <!-- СТАРЫЙ ПРОЕКТ 1 -->
           <article class="project reveal" data-category="web">
             <a href="#contacts">
               <div class="project-image">
@@ -2214,6 +2243,7 @@
             </a>
           </article>
 
+          <!-- СТАРЫЙ ПРОЕКТ 2 -->
           <article class="project reveal" data-category="design">
             <a href="#contacts">
               <div class="project-image">
@@ -2238,6 +2268,7 @@
             </a>
           </article>
 
+          <!-- СТАРЫЙ ПРОЕКТ 3 -->
           <article class="project reveal" data-category="code">
             <a href="#contacts">
               <div class="project-image">
@@ -2262,6 +2293,7 @@
             </a>
           </article>
 
+          <!-- СТАРЫЙ ПРОЕКТ 4 -->
           <article class="project reveal" data-category="web">
             <a href="#contacts">
               <div class="project-image">
@@ -2286,10 +2318,144 @@
             </a>
           </article>
 
+          <!-- НОВЫЙ ПРОЕКТ 1: НОЁЛ -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/NOEL/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Открыть сайт НОЁЛ — интернет-магазин праздничного декора">
+              <div class="project-image">
+                <img src="images/noel.webp"
+                     alt="НОЁЛ — интернет-магазин праздничного декора"
+                     loading="lazy">
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">НОЁЛ</h3>
+                  <p class="project-type">Интернет-магазин праздничного декора</p>
+                  <p class="project-description">
+                    Сайт праздничного магазина с авторской визуальной концепцией,
+                    сезонными коллекциями и адаптивным дизайном.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- НОВЫЙ ПРОЕКТ 2: БРИФМАКЕР -->
+          <article class="project reveal" data-category="code">
+            <a href="https://brief-maker-ten.vercel.app/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Открыть БрифМакер — SaaS-веб-приложение">
+              <div class="project-image">
+                <img src="images/briefmaker.webp"
+                     alt="БрифМакер — SaaS-веб-приложение"
+                     loading="lazy">
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">БрифМакер (BriefMaker)</h3>
+                  <p class="project-type">SaaS-веб-приложение</p>
+                  <p class="project-description">
+                    Веб-приложение для создания клиентских брифов,
+                    сбора заявок и управления ответами. Личный кабинет,
+                    регистрация, облачная база данных и система тарифов.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- НОВЫЙ ПРОЕКТ 3: ФОРМА -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/forma-architectural/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Открыть ФОРМА — сайт студии архитектурного макетирования">
+              <div class="project-image">
+                <img src="images/forma.webp"
+                     alt="ФОРМА — студия архитектурного макетирования"
+                     loading="lazy">
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">ФОРМА</h3>
+                  <p class="project-type">Студия архитектурного макетирования</p>
+                  <p class="project-description">
+                    Концептуальный редизайн сайта студии архитектурного
+                    макетирования. Новая визуальная концепция, презентация
+                    услуг, портфолио и адаптивная вёрстка.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- НОВЫЙ ПРОЕКТ 4: МЕТРИКА -->
+          <article class="project reveal" data-category="code">
+            <a href="https://svetdesignlab.github.io/marketing-analytics-landing/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Открыть Метрика — платформу маркетинговой аналитики">
+              <div class="project-image">
+                <img src="images/metrika.webp"
+                     alt="Метрика — платформа маркетинговой аналитики"
+                     loading="lazy">
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">Метрика</h3>
+                  <p class="project-type">Платформа маркетинговой аналитики</p>
+                  <p class="project-description">
+                    Концепция цифровой платформы для планирования рекламных
+                    кампаний, управления бюджетами, аналитики и оценки
+                    эффективности маркетинга.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- НОВЫЙ ПРОЕКТ 5: ЛАД -->
+          <article class="project reveal" data-category="code">
+            <a href="https://svetdesignlab.github.io/lad-landing/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Открыть ЛАД — сервис управления личными финансами">
+              <div class="project-image">
+                <img src="images/lad.webp"
+                     alt="ЛАД — сервис управления личными финансами"
+                     loading="lazy">
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">ЛАД</h3>
+                  <p class="project-type">Сервис управления личными финансами</p>
+                  <p class="project-description">
+                    Концепция цифрового сервиса для управления бюджетом,
+                    планирования расходов, отслеживания финансовых целей
+                    и контроля личных финансов.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
         </div>
 
         <p class="portfolio-note">
-          Визуальные превью сейчас демонстрационные.
+          Каждый проект можно открыть по нажатию на изображение или карточку.
         </p>
 
       </div>
