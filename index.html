@@ -21,19 +21,19 @@
 
   <style>
     :root {
-      --bg: #050505;
-      --bg-soft: #0b0b0b;
-      --bg-card: #101010;
-      --gold: #AC7C3C;
-      --gold-light: #d2a66d;
-      --white: #f3f0eb;
-      --gray: #85817b;
-      --gray-dark: #45413c;
-      --line: rgba(172, 124, 60, 0.25);
-      --font-main: "Afacad Flux", sans-serif;
-      --font-logo: "Russo One", sans-serif;
-      --container: 1320px;
-      --transition: 0.4s ease;
+      \--bg: #050505;
+      \--bg-soft: #0b0b0b;
+      \--bg-card: #101010;
+      \--gold: #AC7C3C;
+      \--gold-light: #d2a66d;
+      \--white: #f3f0eb;
+      \--gray: #85817b;
+      \--gray-dark: #45413c;
+      \--line: rgba(172, 124, 60, 0.25);
+      \--font-main: "Afacad Flux", sans-serif;
+      \--font-logo: "Russo One", sans-serif;
+      \--container: 1320px;
+      \--transition: 0.4s ease;
     }
 
     * {
@@ -852,6 +852,17 @@
       transform: scale(1.04);
     }
 
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .project:hover .project-image img {
+      transform: scale(1.04);
+    }
+
     .art-one {
       background: radial-gradient(circle at 70% 40%, #403020, transparent 30%), linear-gradient(135deg, #17120d, #050505);
     }
@@ -869,17 +880,31 @@
     }
 
     .project-mockup {
-      width: 70%;
-      height: 65%;
-      border: 1px solid rgba(172,124,60,0.5);
-      background: rgba(5,5,5,0.75);
+      width: 92%;
+      height: 92%;
+      border: 0;
+      background: transparent;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 25px;
-      box-shadow: 0 20px 70px #000;
+      justify-content: center;
+      padding: 0;
+      overflow: visible;
+      box-shadow: none;
       transform: rotate(-5deg);
       transition: transform 0.6s ease;
+    }
+
+    .project-mockup img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      min-height: 0;
+      flex: 1;
+      object-fit: contain;
+      object-position: center;
+      background: transparent;
+      filter: drop-shadow(0 18px 32px rgba(0,0,0,0.55));
     }
 
     .project:nth-child(even) .project-mockup {
@@ -933,10 +958,19 @@
       margin-top: 5px;
     }
 
+    .project-description {
+      color: var(--gray);
+      font-size: 15px;
+      line-height: 1.5;
+      margin-top: 12px;
+      max-width: 520px;
+    }
+
     .project-arrow {
       font-size: 25px;
       color: var(--gold);
       transition: transform var(--transition);
+      flex-shrink: 0;
     }
 
     .project:hover .project-arrow {
@@ -1766,7 +1800,17 @@
       }
 
       .project-mockup {
-        padding: 15px;
+        width: 96%;
+        height: 96%;
+        padding: 0;
+      }
+
+      .project-title {
+        font-size: 24px;
+      }
+
+      .project-description {
+        font-size: 14px;
       }
 
       .workflow-grid {
@@ -2161,7 +2205,7 @@
         </div>
 
         <div class="vibe-visual reveal">
-          <div class="code-object">&lt;/&gt;</div>
+          <div class="code-object">\&lt;/\&gt;</div>
           <div class="code-caption">IDEAS INTO DIGITAL PRODUCTS</div>
         </div>
 
@@ -2170,130 +2214,183 @@
 
     <!-- PORTFOLIO -->
     <section class="section" id="portfolio">
-      <div class="container">
+    <div class="container">
 
-        <div class="portfolio-header reveal">
-          <div>
-            <div class="section-label">03 / Портфолио</div>
-            <h2 class="section-title">
-              Избранные <span class="gold">проекты</span>
-            </h2>
-          </div>
-
-          <div class="portfolio-filters">
-            <button class="filter-button active" data-filter="all">Все</button>
-            <button class="filter-button" data-filter="web">Сайты</button>
-            <button class="filter-button" data-filter="design">Дизайн</button>
-            <button class="filter-button" data-filter="code">Разработка</button>
-          </div>
+      <div class="portfolio-header reveal">
+        <div>
+          <div class="section-label">03 / Портфолио</div>
+          <h2 class="section-title">
+            Избранные <span class="gold">проекты</span>
+          </h2>
         </div>
 
-        <div class="portfolio-grid">
-
-          <article class="project reveal" data-category="web">
-            <a href="#contacts">
-              <div class="project-image">
-                <div class="project-art art-one">
-                  <div class="project-mockup">
-                    <div class="mockup-logo">ДПК / Студия</div>
-                    <div class="mockup-title">Digital<br>Experience</div>
-                    <div>
-                      <div class="mockup-line"></div>
-                      <div class="mockup-small">DESIGN / DEVELOPMENT</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="project-info">
-                <div>
-                  <h3 class="project-title">Цифровая Студия</h3>
-                  <p class="project-type">Веб-дизайн / Разработка</p>
-                </div>
-                <span class="project-arrow">↗</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project reveal" data-category="design">
-            <a href="#contacts">
-              <div class="project-image">
-                <div class="project-art art-two">
-                  <div class="project-mockup">
-                    <div class="mockup-logo">BRAND / IDENTITY</div>
-                    <div class="mockup-title">Visual<br>Identity</div>
-                    <div>
-                      <div class="mockup-line"></div>
-                      <div class="mockup-small">BRANDING / DESIGN</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="project-info">
-                <div>
-                  <h3 class="project-title">Brand Identity</h3>
-                  <p class="project-type">Фирменный стиль / UX/UI</p>
-                </div>
-                <span class="project-arrow">↗</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project reveal" data-category="code">
-            <a href="#contacts">
-              <div class="project-image">
-                <div class="project-art art-three">
-                  <div class="project-mockup">
-                    <div class="mockup-logo">WEB APPLICATION</div>
-                    <div class="mockup-title">Digital<br>Product</div>
-                    <div>
-                      <div class="mockup-line"></div>
-                      <div class="mockup-small">CODE / MVP / AI</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="project-info">
-                <div>
-                  <h3 class="project-title">Web Application</h3>
-                  <p class="project-type">Веб-приложение / MVP</p>
-                </div>
-                <span class="project-arrow">↗</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project reveal" data-category="web">
-            <a href="#contacts">
-              <div class="project-image">
-                <div class="project-art art-four">
-                  <div class="project-mockup">
-                    <div class="mockup-logo">BUSINESS / WEB</div>
-                    <div class="mockup-title">Business<br>Website</div>
-                    <div>
-                      <div class="mockup-line"></div>
-                      <div class="mockup-small">STRATEGY / WEB DESIGN</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="project-info">
-                <div>
-                  <h3 class="project-title">Business Website</h3>
-                  <p class="project-type">Сайт / Маркетинговая упаковка</p>
-                </div>
-                <span class="project-arrow">↗</span>
-              </div>
-            </a>
-          </article>
-
+        <div class="portfolio-filters">
+          <button class="filter-button active" data-filter="all">Все</button>
+          <button class="filter-button" data-filter="web">Сайты</button>
+          <button class="filter-button" data-filter="design">Дизайн</button>
+          <button class="filter-button" data-filter="code">Разработка</button>
         </div>
+      </div>
 
-        <p class="portfolio-note">
-          Визуальные превью сейчас демонстрационные.
-        </p>
+      <div class="portfolio-grid">
+
+        <!-- ПРОЕКТ 1: НОЁЛ -->
+        <article class="project reveal" data-category="web">
+          <a href="https://svetdesignlab.github.io/NOEL/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Открыть сайт НОЁЛ — интернет-магазин праздничного декора">
+            <div class="project-image">
+              <div class="project-art art-one">
+                <div class="project-mockup">
+                  <img src="images/noel.png"
+                       alt="Скриншот сайта НОЁЛ — интернет-магазин праздничного декора"
+                       loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-title">НОЁЛ</h3>
+                <p class="project-type">Интернет-магазин праздничного декора</p>
+                <p class="project-description">
+                  Сайт праздничного магазина с авторской визуальной концепцией,
+                  сезонными коллекциями и адаптивным дизайном.
+                </p>
+              </div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ПРОЕКТ 2: БРИФМАКЕР -->
+        <article class="project reveal" data-category="code">
+          <a href="https://brief-maker-ten.vercel.app/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Открыть БрифМакер — SaaS-веб-приложение">
+            <div class="project-image">
+              <div class="project-art art-two">
+                <div class="project-mockup">
+                  <img src="images/briefmaker.png"
+                       alt="Скриншот БрифМакер — сервиса создания клиентских брифов"
+                       loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-title">БрифМакер (BriefMaker)</h3>
+                <p class="project-type">SaaS-веб-приложение</p>
+                <p class="project-description">
+                  Веб-приложение для создания клиентских брифов,
+                  сбора заявок и управления ответами. Личный кабинет,
+                  регистрация, облачная база данных и система тарифов.
+                </p>
+              </div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ПРОЕКТ 3: ФОРМА -->
+        <article class="project reveal" data-category="web">
+          <a href="https://svetdesignlab.github.io/forma-architectural/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Открыть ФОРМА — сайт студии архитектурного макетирования">
+            <div class="project-image">
+              <div class="project-art art-three">
+                <div class="project-mockup">
+                  <img src="images/forma.png"
+                       alt="Скриншот сайта ФОРМА — студии архитектурного макетирования"
+                       loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-title">ФОРМА</h3>
+                <p class="project-type">Студия архитектурного макетирования</p>
+                <p class="project-description">
+                  Концептуальный редизайн сайта студии архитектурного
+                  макетирования. Новая визуальная концепция, презентация
+                  услуг, портфолио и адаптивная вёрстка.
+                </p>
+              </div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ПРОЕКТ 4: МЕТРИКА -->
+        <article class="project reveal" data-category="code">
+          <a href="https://svetdesignlab.github.io/marketing-analytics-landing/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Открыть Метрика — платформу маркетинговой аналитики">
+            <div class="project-image">
+              <div class="project-art art-four">
+                <div class="project-mockup">
+                  <img src="images/metrika.png"
+                       alt="Скриншот Метрика — платформы маркетинговой аналитики"
+                       loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-title">Метрика</h3>
+                <p class="project-type">Платформа маркетинговой аналитики</p>
+                <p class="project-description">
+                  Концепция цифровой платформы для планирования рекламных
+                  кампаний, управления бюджетами, аналитики и оценки
+                  эффективности маркетинга.
+                </p>
+              </div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ПРОЕКТ 5: ЛАД -->
+        <article class="project reveal" data-category="code">
+          <a href="https://svetdesignlab.github.io/lad-landing/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Открыть ЛАД — сервис управления личными финансами">
+            <div class="project-image">
+              <div class="project-art art-one">
+                <div class="project-mockup">
+                  <img src="images/lad.png"
+                       alt="Скриншот ЛАД — сервиса управления личными финансами"
+                       loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-title">ЛАД</h3>
+                <p class="project-type">Сервис управления личными финансами</p>
+                <p class="project-description">
+                  Концепция цифрового сервиса для управления бюджетом,
+                  планирования расходов, отслеживания финансовых целей
+                  и контроля личных финансов.
+                </p>
+              </div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
 
       </div>
-    </section>
+
+      <p class="portfolio-note">
+        Каждый проект можно открыть по нажатию на изображение или карточку.
+      </p>
+
+    </div>
+  </section>
 
     <!-- PRICE -->
     <section class="section price-section" id="price">
