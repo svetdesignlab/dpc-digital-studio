@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>ДПК Цифровая студия — Дизайн, разработка и цифровые продукты</title>
-  <meta name="description" content="ДПК Цифровая студия. Создание сайтов под ключ, веб-дизайн, разработка цифровых продуктов, вайбкодинг и автоматизация бизнеса.">
+  <meta name="description"
+    content="ДПК Цифровая студия. Создание сайтов под ключ, веб-дизайн, разработка цифровых продуктов, вайбкодинг и автоматизация бизнеса.">
   <meta name="theme-color" content="#050505">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://designpluscode.ru/">
@@ -17,7 +19,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@300;400;500;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@300;400;500;600;700;800&family=Russo+One&display=swap"
+    rel="stylesheet">
 
   <style>
     :root {
@@ -179,8 +183,13 @@
     }
 
     @keyframes loading {
-      from { transform: translateX(-100%); }
-      to { transform: translateX(0); }
+      from {
+        transform: translateX(-100%);
+      }
+
+      to {
+        transform: translateX(0);
+      }
     }
 
     /* HEADER */
@@ -322,7 +331,7 @@
       width: 800px;
       height: 800px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(172,124,60,0.09), transparent 65%);
+      background: radial-gradient(circle, rgba(172, 124, 60, 0.09), transparent 65%);
       pointer-events: none;
     }
 
@@ -450,14 +459,14 @@
       inset: 80px;
       border-radius: 50%;
       background: radial-gradient(circle at 32% 25%, #f0dfc2 0%, #9a8b76 8%, #4c4439 22%, #171512 43%, #080808 60%, #80643e 78%, #17130e 100%);
-      box-shadow: inset -25px -30px 60px #000, inset 15px 15px 35px rgba(255,255,255,0.12), 0 0 90px rgba(172,124,60,0.12);
+      box-shadow: inset -25px -30px 60px #000, inset 15px 15px 35px rgba(255, 255, 255, 0.12), 0 0 90px rgba(172, 124, 60, 0.12);
       animation: orbRotate 12s linear infinite;
     }
 
     .orbital-ring {
       position: absolute;
       inset: 25px;
-      border: 1px solid rgba(172,124,60,0.5);
+      border: 1px solid rgba(172, 124, 60, 0.5);
       border-radius: 50%;
       transform: rotateX(68deg) rotateZ(-25deg);
     }
@@ -465,13 +474,13 @@
     .orbital-ring.ring-two {
       inset: 0;
       transform: rotateY(65deg) rotateX(20deg);
-      border-color: rgba(172,124,60,0.22);
+      border-color: rgba(172, 124, 60, 0.22);
     }
 
     .orbital-ring.ring-three {
       inset: 55px;
       transform: rotateX(70deg) rotateY(45deg);
-      border-color: rgba(255,255,255,0.15);
+      border-color: rgba(255, 255, 255, 0.15);
     }
 
     .orbital-dot {
@@ -496,13 +505,27 @@
     }
 
     @keyframes floatObject {
-      0%, 100% { translate: 0 0; rotate: -5deg; }
-      50% { translate: 0 -20px; rotate: 5deg; }
+
+      0%,
+      100% {
+        translate: 0 0;
+        rotate: -5deg;
+      }
+
+      50% {
+        translate: 0 -20px;
+        rotate: 5deg;
+      }
     }
 
     @keyframes orbRotate {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     .hero-bottom {
@@ -562,8 +585,13 @@
     }
 
     @keyframes marqueeMove {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
     }
 
     /* SERVICES */
@@ -731,14 +759,14 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      background: radial-gradient(circle at 50% 50%, rgba(172,124,60,0.1), transparent 60%), #080807;
+      background: radial-gradient(circle at 50% 50%, rgba(172, 124, 60, 0.1), transparent 60%), #080807;
     }
 
     .vibe-visual::before,
     .vibe-visual::after {
       content: "";
       position: absolute;
-      border: 1px solid rgba(172,124,60,0.18);
+      border: 1px solid rgba(172, 124, 60, 0.18);
       border-radius: 50%;
       width: 350px;
       height: 350px;
@@ -755,7 +783,7 @@
       font-size: 115px;
       color: var(--gold);
       font-weight: 300;
-      text-shadow: 0 0 55px rgba(172,124,60,0.25);
+      text-shadow: 0 0 55px rgba(172, 124, 60, 0.25);
       animation: codeFloat 5s ease-in-out infinite;
     }
 
@@ -769,8 +797,15 @@
     }
 
     @keyframes codeFloat {
-      0%, 100% { transform: rotate(-8deg) translateY(0); }
-      50% { transform: rotate(8deg) translateY(-15px); }
+
+      0%,
+      100% {
+        transform: rotate(-8deg) translateY(0);
+      }
+
+      50% {
+        transform: rotate(8deg) translateY(-15px);
+      }
     }
 
     /* PORTFOLIO */
@@ -830,7 +865,7 @@
       position: relative;
       overflow: hidden;
       background: #10100f;
-      border: 1px solid rgba(172,124,60,0.18);
+      border: 1px solid rgba(172, 124, 60, 0.18);
     }
 
     .project:nth-child(even) .project-image {
@@ -904,7 +939,7 @@
       object-fit: contain;
       object-position: center;
       background: transparent;
-      filter: drop-shadow(0 18px 32px rgba(0,0,0,0.55));
+      filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.55));
     }
 
     .project:nth-child(even) .project-mockup {
@@ -1077,8 +1112,15 @@
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* ABOUT */
@@ -1121,7 +1163,7 @@
       line-height: 1.65;
     }
 
-    .about-text p + p {
+    .about-text p+p {
       margin-top: 18px;
     }
 
@@ -1383,7 +1425,7 @@
       gap: 25px;
       background: #11100e;
       border: 1px solid var(--line);
-      box-shadow: 0 15px 60px rgba(0,0,0,0.65);
+      box-shadow: 0 15px 60px rgba(0, 0, 0, 0.65);
     }
 
     .cookie-banner.visible {
@@ -1392,8 +1434,15 @@
     }
 
     @keyframes cookieAppear {
-      from { opacity: 0; transform: translateY(15px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     .cookie-title {
@@ -1444,7 +1493,7 @@
     }
 
     .cookie-reject:hover {
-      background: rgba(172,124,60,0.12);
+      background: rgba(172, 124, 60, 0.12);
     }
 
     /* BACK TO TOP */
@@ -1556,7 +1605,7 @@
       .nav {
         position: fixed;
         inset: 0;
-        background: rgba(5,5,5,0.98);
+        background: rgba(5, 5, 5, 0.98);
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -1861,6 +1910,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       *,
       *::before,
       *::after {
@@ -1911,10 +1961,7 @@
         Обсудить проект ↗
       </a>
 
-      <button class="menu-toggle" id="menuToggle"
-              aria-label="Открыть меню"
-              aria-expanded="false"
-              aria-controls="nav">
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
         <span></span>
         <span></span>
       </button>
@@ -2214,183 +2261,255 @@
 
     <!-- PORTFOLIO -->
     <section class="section" id="portfolio">
-    <div class="container">
+      <div class="container">
 
-      <div class="portfolio-header reveal">
-        <div>
-          <div class="section-label">03 / Портфолио</div>
-          <h2 class="section-title">
-            Избранные <span class="gold">проекты</span>
-          </h2>
+        <div class="portfolio-header reveal">
+          <div>
+            <div class="section-label">03 / Портфолио</div>
+            <h2 class="section-title">
+              Избранные <span class="gold">проекты</span>
+            </h2>
+          </div>
+
+          <div class="portfolio-filters">
+            <button class="filter-button active" data-filter="all">Все</button>
+            <button class="filter-button" data-filter="web">Сайты</button>
+            <button class="filter-button" data-filter="design">Дизайн</button>
+            <button class="filter-button" data-filter="code">Разработка</button>
+          </div>
         </div>
 
-        <div class="portfolio-filters">
-          <button class="filter-button active" data-filter="all">Все</button>
-          <button class="filter-button" data-filter="web">Сайты</button>
-          <button class="filter-button" data-filter="design">Дизайн</button>
-          <button class="filter-button" data-filter="code">Разработка</button>
+        <div class="portfolio-grid">
+
+          <!-- ПРОЕКТ 1: НОЁЛ -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/NOEL/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть сайт НОЁЛ — интернет-магазин праздничного декора">
+              <div class="project-image">
+                <div class="project-art art-one">
+                  <div class="project-mockup">
+                    <img src="images/noel.png" alt="Скриншот сайта НОЁЛ — интернет-магазин праздничного декора"
+                      loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">НОЁЛ</h3>
+                  <p class="project-type">Интернет-магазин праздничного декора</p>
+                  <p class="project-description">
+                    Сайт праздничного магазина с авторской визуальной концепцией,
+                    сезонными коллекциями и адаптивным дизайном.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 2: БРИФМАКЕР -->
+          <article class="project reveal" data-category="code">
+            <a href="https://brief-maker-ten.vercel.app/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть БрифМакер — SaaS-веб-приложение">
+              <div class="project-image">
+                <div class="project-art art-two">
+                  <div class="project-mockup">
+                    <img src="images/briefmaker.png" alt="Скриншот БрифМакер — сервиса создания клиентских брифов"
+                      loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">БрифМакер (BriefMaker)</h3>
+                  <p class="project-type">SaaS-веб-приложение</p>
+                  <p class="project-description">
+                    Веб-приложение для создания клиентских брифов,
+                    сбора заявок и управления ответами. Личный кабинет,
+                    регистрация, облачная база данных и система тарифов.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 3: ФОРМА -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/forma-architectural/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть ФОРМА — сайт студии архитектурного макетирования">
+              <div class="project-image">
+                <div class="project-art art-three">
+                  <div class="project-mockup">
+                    <img src="images/forma.png" alt="Скриншот сайта ФОРМА — студии архитектурного макетирования"
+                      loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">ФОРМА</h3>
+                  <p class="project-type">Студия архитектурного макетирования</p>
+                  <p class="project-description">
+                    Концептуальный редизайн сайта студии архитектурного
+                    макетирования. Новая визуальная концепция, презентация
+                    услуг, портфолио и адаптивная вёрстка.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 4: МЕТРИКА -->
+          <article class="project reveal" data-category="code">
+            <a href="https://svetdesignlab.github.io/marketing-analytics-landing/" target="_blank"
+              rel="noopener noreferrer" aria-label="Открыть Метрика — платформу маркетинговой аналитики">
+              <div class="project-image">
+                <div class="project-art art-four">
+                  <div class="project-mockup">
+                    <img src="images/metrika.png" alt="Скриншот Метрика — платформы маркетинговой аналитики"
+                      loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">Метрика</h3>
+                  <p class="project-type">Платформа маркетинговой аналитики</p>
+                  <p class="project-description">
+                    Концепция цифровой платформы для планирования рекламных
+                    кампаний, управления бюджетами, аналитики и оценки
+                    эффективности маркетинга.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 5: ЛАД -->
+          <article class="project reveal" data-category="code">
+            <a href="https://svetdesignlab.github.io/lad-landing/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть ЛАД — сервис управления личными финансами">
+              <div class="project-image">
+                <div class="project-art art-one">
+                  <div class="project-mockup">
+                    <img src="images/lad.png" alt="Скриншот ЛАД — сервиса управления личными финансами" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">ЛАД</h3>
+                  <p class="project-type">Сервис управления личными финансами</p>
+                  <p class="project-description">
+                    Концепция цифрового сервиса для управления бюджетом,
+                    планирования расходов, отслеживания финансовых целей
+                    и контроля личных финансов.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 6: СЕВЕРНЫЙ КВАРТАЛ -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/sever-store/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть сайт Северный квартал — концепция городского квартала">
+
+              <div class="project-image">
+                <div class="project-art art-sever">
+                  <div class="project-mockup">
+                    <img src="images/sever-store.png"
+                      alt="Скриншот сайта Северный квартал — концепция городского квартала" loading="lazy">
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">СЕВЕРНЫЙ КВАРТАЛ</h3>
+                  <p class="project-type">Концепция городского квартала</p>
+                  <p class="project-description">
+                    Концептуальный сайт городского квартала.
+                    Архитектура, пространства и современная
+                    городская среда в единой визуальной концепции.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 7: ЗЕРНО -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/ZERNO/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть сайт ЗЕРНО — концепция авторской кофейни">
+
+              <div class="project-image">
+                <div class="project-art art-sever">
+                  <div class="project-mockup">
+                    <img src="images/zerno.png" alt="Скриншот сайта ЗЕРНО — концепция авторской кофейни" loading="lazy">
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">ЗЕРНО</h3>
+                  <p class="project-type">Концепция авторской кофейни</p>
+                  <p class="project-description">
+                    Концептуальный сайт авторской кофейни.
+                    Кофейное меню, авторские напитки и атмосфера
+                    заведения в единой визуальной концепции.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+
+            </a>
+          </article>
+
+          <!-- ПРОЕКТ 8: СОСТАВ -->
+          <article class="project reveal" data-category="web">
+            <a href="https://svetdesignlab.github.io/sostav-platform/" target="_blank" rel="noopener noreferrer"
+              aria-label="Открыть сайт СОСТАВ — платформа талантов и возможностей">
+
+              <div class="project-image">
+                <div class="project-art art-sever">
+                  <div class="project-mockup">
+                    <img src="images/sostav.png" alt="Скриншот сайта СОСТАВ — платформа талантов и возможностей"
+                      loading="lazy">
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <h3 class="project-title">СОСТАВ</h3>
+                  <p class="project-type">Платформа талантов и возможностей</p>
+                  <p class="project-description">
+                    Концептуальный сайт платформы подбора специалистов.
+                    Решения для работодателей и соискателей, формирования
+                    сильных команд и развития бизнеса.
+                  </p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+
+            </a>
+          </article>
+
         </div>
-      </div>
 
-      <div class="portfolio-grid">
-
-        <!-- ПРОЕКТ 1: НОЁЛ -->
-        <article class="project reveal" data-category="web">
-          <a href="https://svetdesignlab.github.io/NOEL/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Открыть сайт НОЁЛ — интернет-магазин праздничного декора">
-            <div class="project-image">
-              <div class="project-art art-one">
-                <div class="project-mockup">
-                  <img src="images/noel.png"
-                       alt="Скриншот сайта НОЁЛ — интернет-магазин праздничного декора"
-                       loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3 class="project-title">НОЁЛ</h3>
-                <p class="project-type">Интернет-магазин праздничного декора</p>
-                <p class="project-description">
-                  Сайт праздничного магазина с авторской визуальной концепцией,
-                  сезонными коллекциями и адаптивным дизайном.
-                </p>
-              </div>
-              <span class="project-arrow">↗</span>
-            </div>
-          </a>
-        </article>
-
-        <!-- ПРОЕКТ 2: БРИФМАКЕР -->
-        <article class="project reveal" data-category="code">
-          <a href="https://brief-maker-ten.vercel.app/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Открыть БрифМакер — SaaS-веб-приложение">
-            <div class="project-image">
-              <div class="project-art art-two">
-                <div class="project-mockup">
-                  <img src="images/briefmaker.png"
-                       alt="Скриншот БрифМакер — сервиса создания клиентских брифов"
-                       loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3 class="project-title">БрифМакер (BriefMaker)</h3>
-                <p class="project-type">SaaS-веб-приложение</p>
-                <p class="project-description">
-                  Веб-приложение для создания клиентских брифов,
-                  сбора заявок и управления ответами. Личный кабинет,
-                  регистрация, облачная база данных и система тарифов.
-                </p>
-              </div>
-              <span class="project-arrow">↗</span>
-            </div>
-          </a>
-        </article>
-
-        <!-- ПРОЕКТ 3: ФОРМА -->
-        <article class="project reveal" data-category="web">
-          <a href="https://svetdesignlab.github.io/forma-architectural/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Открыть ФОРМА — сайт студии архитектурного макетирования">
-            <div class="project-image">
-              <div class="project-art art-three">
-                <div class="project-mockup">
-                  <img src="images/forma.png"
-                       alt="Скриншот сайта ФОРМА — студии архитектурного макетирования"
-                       loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3 class="project-title">ФОРМА</h3>
-                <p class="project-type">Студия архитектурного макетирования</p>
-                <p class="project-description">
-                  Концептуальный редизайн сайта студии архитектурного
-                  макетирования. Новая визуальная концепция, презентация
-                  услуг, портфолио и адаптивная вёрстка.
-                </p>
-              </div>
-              <span class="project-arrow">↗</span>
-            </div>
-          </a>
-        </article>
-
-        <!-- ПРОЕКТ 4: МЕТРИКА -->
-        <article class="project reveal" data-category="code">
-          <a href="https://svetdesignlab.github.io/marketing-analytics-landing/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Открыть Метрика — платформу маркетинговой аналитики">
-            <div class="project-image">
-              <div class="project-art art-four">
-                <div class="project-mockup">
-                  <img src="images/metrika.png"
-                       alt="Скриншот Метрика — платформы маркетинговой аналитики"
-                       loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3 class="project-title">Метрика</h3>
-                <p class="project-type">Платформа маркетинговой аналитики</p>
-                <p class="project-description">
-                  Концепция цифровой платформы для планирования рекламных
-                  кампаний, управления бюджетами, аналитики и оценки
-                  эффективности маркетинга.
-                </p>
-              </div>
-              <span class="project-arrow">↗</span>
-            </div>
-          </a>
-        </article>
-
-        <!-- ПРОЕКТ 5: ЛАД -->
-        <article class="project reveal" data-category="code">
-          <a href="https://svetdesignlab.github.io/lad-landing/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Открыть ЛАД — сервис управления личными финансами">
-            <div class="project-image">
-              <div class="project-art art-one">
-                <div class="project-mockup">
-                  <img src="images/lad.png"
-                       alt="Скриншот ЛАД — сервиса управления личными финансами"
-                       loading="lazy">
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3 class="project-title">ЛАД</h3>
-                <p class="project-type">Сервис управления личными финансами</p>
-                <p class="project-description">
-                  Концепция цифрового сервиса для управления бюджетом,
-                  планирования расходов, отслеживания финансовых целей
-                  и контроля личных финансов.
-                </p>
-              </div>
-              <span class="project-arrow">↗</span>
-            </div>
-          </a>
-        </article>
+        <p class="portfolio-note">
+          Каждый проект можно открыть по нажатию на изображение или карточку.
+        </p>
 
       </div>
-
-      <p class="portfolio-note">
-        Каждый проект можно открыть по нажатию на изображение или карточку.
-      </p>
-
-    </div>
-  </section>
+    </section>
 
     <!-- PRICE -->
     <section class="section price-section" id="price">
@@ -2432,9 +2551,7 @@
       <div class="container about-layout">
 
         <div class="about-photo reveal">
-          <img src="images/svetlana.jpg"
-               alt="Светлана — веб-дизайнер и разработчик"
-               loading="lazy">
+          <img src="images/svetlana.jpg" alt="Светлана — веб-дизайнер и разработчик" loading="lazy">
         </div>
 
         <div class="about-content reveal">
@@ -2613,21 +2730,14 @@
               и определим следующий шаг.
             </p>
 
-            <a href="https://t.me/DPCMarketX_Studio"
-               class="button-primary"
-               target="_blank"
-               rel="noopener noreferrer"
-               style="margin-top: 35px;">
+            <a href="https://t.me/DPCMarketX_Studio" class="button-primary" target="_blank" rel="noopener noreferrer"
+              style="margin-top: 35px;">
               Написать в Telegram
               <span class="arrow">↗</span>
             </a>
 
             <label class="telegram-consent" for="telegramConsent">
-              <input
-                type="checkbox"
-                id="telegramConsent"
-                name="telegramConsent"
-              >
+              <input type="checkbox" id="telegramConsent" name="telegramConsent">
 
               <span>
                 Я даю согласие на обработку персональных данных
@@ -2658,40 +2768,30 @@
 
             <div class="contact-item">
               <span class="contact-label">Telegram</span>
-              <a class="contact-value"
-                 href="https://t.me/DPCMarketX_Studio"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a class="contact-value" href="https://t.me/DPCMarketX_Studio" target="_blank" rel="noopener noreferrer">
                 @DPCMarketX_Studio ↗
               </a>
             </div>
 
             <div class="contact-item">
               <span class="contact-label">ВКонтакте</span>
-              <a class="contact-value"
-                 href="https://vk.ru/designpluscode"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a class="contact-value" href="https://vk.ru/designpluscode" target="_blank" rel="noopener noreferrer">
                 vk.ru/designpluscode ↗
               </a>
             </div>
 
             <div class="contact-item">
               <span class="contact-label">Behance</span>
-              <a class="contact-value"
-                 href="https://www.behance.net/WEBDESIGNger_UXUI"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a class="contact-value" href="https://www.behance.net/WEBDESIGNger_UXUI" target="_blank"
+                rel="noopener noreferrer">
                 Портфолио ↗
               </a>
             </div>
 
             <div class="contact-item">
               <span class="contact-label">GitHub</span>
-              <a class="contact-value"
-                 href="https://github.com/svetdesignlab"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a class="contact-value" href="https://github.com/svetdesignlab" target="_blank"
+                rel="noopener noreferrer">
                 GitHub ↗
               </a>
             </div>
@@ -2729,10 +2829,7 @@
   </footer>
 
   <!-- COOKIE BANNER -->
-  <section class="cookie-banner"
-           id="cookieBanner"
-           aria-label="Уведомление об использовании Cookie"
-           aria-live="polite">
+  <section class="cookie-banner" id="cookieBanner" aria-label="Уведомление об использовании Cookie" aria-live="polite">
 
     <div>
       <div class="cookie-title">Настройки конфиденциальности</div>
@@ -2794,7 +2891,7 @@
       toTop.classList.toggle("visible", scrollTop > 500);
     }
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("scroll", handleScroll, {passive: true});
     handleScroll();
 
     toTop.addEventListener("click", () => {
@@ -3146,8 +3243,8 @@
 
       /* YANDEX METRIKA */
 
-      (function(m, e, t, r, i, k, a) {
-        m[i] = m[i] || function() {
+      (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () {
           (m[i].a = m[i].a || []).push(arguments);
         };
 
@@ -3197,7 +3294,7 @@
         start: (new Date()).getTime()
       });
 
-      (function(d, w, id) {
+      (function (d, w, id) {
         if (d.getElementById(id)) return;
 
         var ts = d.createElement("script");
@@ -3206,7 +3303,7 @@
         ts.id = id;
         ts.src = "https://top-fwz1.mail.ru/js/code.js";
 
-        var f = function() {
+        var f = function () {
           var s = d.getElementsByTagName("script")[0];
           s.parentNode.insertBefore(ts, s);
         };
@@ -3262,13 +3359,11 @@
   <!-- TOP.MAIL.RU COUNTER FALLBACK -->
   <noscript>
     <div>
-      <img
-        src="https://top-fwz1.mail.ru/counter?id=3828858;js=na"
-        style="position:absolute;left:-9999px;"
-        alt="Top.Mail.Ru"
-      >
+      <img src="https://top-fwz1.mail.ru/counter?id=3828858;js=na" style="position:absolute;left:-9999px;"
+        alt="Top.Mail.Ru">
     </div>
   </noscript>
 
 </body>
+
 </html>
